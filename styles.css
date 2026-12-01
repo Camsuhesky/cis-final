@@ -8,3 +8,10 @@ body {
   color: #eeeeee;
   font-family: Arial, sans-serif;
 }
+
+header {
+  background-color: #000000;
+  color: #eeeeee;
+  padding: 20px;
+}
+
