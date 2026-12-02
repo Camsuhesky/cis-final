@@ -2,9 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Silkscreen&display=swap');
 
 body {
-  padding: 25px;
-  margin: 0 
-  background-color: #111111;
+    padding: 25px;
+    margin: 0;
+    background-color: #111111;
   color: #eeeeee;
   font-family: Arial, sans-serif;
 }
@@ -23,4 +23,24 @@ nav a:hover {
   color: #cc3333;
 }
 
+h1, h2, h3 {
+  color: #cc3333;
+  font-family: 'Silkscreen', Arial, sans-serif;
+}
+
+main { 
+  padding: 20px;
+  background-color: #222222;
+  color: #eeeeee;
+}
+
+footer {
+  background-color: #000000;
+  color: #eeeeee;
+  padding: 15px;
+  text-align: center; 
+}
+
+  
+  
 
