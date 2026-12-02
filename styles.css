@@ -15,3 +15,12 @@ header {
   padding: 20px;
 } 
 
+header h1 {
+  color: #cc3333;
+}
+
+nav a:hover {
+  color: #cc3333;
+}
+
+
