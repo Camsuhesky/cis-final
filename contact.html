@@ -85,12 +85,20 @@
      if (fullName === "" || email === "" || phone === "" || birthday === "" || message === "" || password === "" || confirmPassword === "") {
         errorMessage = "Please fill in all fields.";
 
-      }
+     }
      else if (fullName.length < 5 || fullName.length > 50) {
         errorMessage = "Your name must be between 5 and 50 characters.";
      }
      else if (!/^[^\s@]+@(students\.ccsnh\.edu|ccsnh\.edu|gmail\.com)$/i.test(email)) {
         errorMessage = "Please use a permitted email address.";
+     }
+     else if (!/^\(\d{3}\) \d{3}-\d{4}$/.test(phone)) {
+        errorMessage = "Please enter your phone number like (603) 123-4567.";
+     }
+     else if (password !== confirmPassword) {
+        errorMessage = "Your passwords do not match.";
+     }
+     
 
        
      
