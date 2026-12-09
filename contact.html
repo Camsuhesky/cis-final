@@ -79,6 +79,11 @@
      const message = document.getElementById("message").value.trim();
      const password = document.getElementById("password").value;
      const confirmPassword = document.getElementById("confirmPassword").value;
+
+     let errorMessage = "";
+
+     if (fullName === "" || email === "" || phone === "" || birthday === "" || message === "" || password === "" || confirmPassword === "") {
+        errorMessage = "Please fill in all fields.";
     
      
   
